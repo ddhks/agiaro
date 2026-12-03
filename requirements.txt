@@ -1,0 +1,5 @@
+python-socketio[asgi]
+uvicorn
+python-socketio
+eventlet
+websocket-client
